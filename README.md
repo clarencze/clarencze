@@ -6,13 +6,9 @@
 
 ---
 
-## 👋 About Me
+## About Me
 
   Computer Engineering student focused on software engineering and cybersecurity, driven by a passion for building scalable applications and secure digital systems. My interests include backend architecture, database management, API development, and security-oriented system design.
-
-- 🌱 Currently deepening my skills in **Python**, **Django**, **React**, and **JavaScript**
-- 🔭 Building projects that combine software logic with hardware integration
-- 🎯 Goal: Land a role as a Software Engineer
 
 ---
 
@@ -22,7 +18,7 @@
 
 <div align="center">
 
-<h3>🧠 Languages</h3>
+<h3>Languages</h3>
 <table>
 <tr>
 <td align="center">
