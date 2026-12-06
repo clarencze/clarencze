@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="310" viewBox="0 0 256 310" fill="none">
+<style>
+.fx-float{animation:fx-float 3.4s ease-in-out -3.29s infinite;transform-origin:128px 140px}
+.fx-shadow{animation:fx-shadow 3.4s ease-in-out -3.29s infinite;transform-origin:128px 298px}
+.fx-shine{animation:fx-shine 5s ease-in-out 4.27s infinite}
+@keyframes fx-float{0%,100%{transform:translateY(7px) rotate(-2.5deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
+@keyframes fx-shadow{0%,100%{transform:scaleX(1);opacity:.6}50%{transform:scaleX(.72);opacity:.28}}
+@keyframes fx-shine{0%{transform:translateX(-260px)}40%,100%{transform:translateX(300px)}}
+@media (prefers-reduced-motion:reduce){.fx-float,.fx-shadow,.fx-shine{animation:none}}
+</style>
+<defs>
+<clipPath id="fx-clip"><rect width="256" height="256" rx="60"/></clipPath>
+<linearGradient id="fx-band" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fx-gloss" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="fx-sh"><stop offset="0" stop-color="#1A6FFF" stop-opacity=".55"/><stop offset="1" stop-color="#1A6FFF" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse class="fx-shadow" cx="128" cy="298" rx="100" ry="11" fill="url(#fx-sh)"/>
+<g class="fx-float"><g transform="translate(0 10)">
+<rect y="14" width="256" height="256" rx="60" fill="#0b0e16"/>
+<rect y="7" width="256" height="256" rx="60" fill="#161a26"/>
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#0277BD"/>
+<path d="M53.7527 102.651L56.6155 134.593H128.096V102.651H53.7527Z" fill="#EBEBEB"/>
+<path d="M128.095 38H127.985H48L50.9036 69.9423H128.095V38Z" fill="#EBEBEB"/>
+<path d="M128.095 218.841V185.608L127.955 185.645L92.3813 176.04L90.1072 150.564H72.821H58.0425L62.5175 200.718L127.948 218.882L128.095 218.841Z" fill="#EBEBEB"/>
+<path d="M167.318 134.593L163.61 176.019L127.985 185.635V218.866L193.468 200.718L193.948 195.321L201.454 111.229L202.233 102.651L208 38H127.985V69.9423H172.994L170.088 102.651H127.985V134.593H167.318Z" fill="white"/>
+</svg>
+<g clip-path="url(#fx-clip)">
+<rect width="256" height="256" fill="url(#fx-gloss)"/>
+<g transform="rotate(22 128 128)"><rect class="fx-shine" x="-40" y="-80" width="70" height="420" fill="url(#fx-band)"/></g>
+</g>
+</g></g>
+</svg>

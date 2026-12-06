@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="310" viewBox="0 0 256 310" fill="none">
+<style>
+.fx-float{animation:fx-float 3.4s ease-in-out -0.94s infinite;transform-origin:128px 140px}
+.fx-shadow{animation:fx-shadow 3.4s ease-in-out -0.94s infinite;transform-origin:128px 298px}
+.fx-shine{animation:fx-shine 5s ease-in-out 1.22s infinite}
+@keyframes fx-float{0%,100%{transform:translateY(7px) rotate(-2.5deg)}50%{transform:translateY(-7px) rotate(2.5deg)}}
+@keyframes fx-shadow{0%,100%{transform:scaleX(1);opacity:.6}50%{transform:scaleX(.72);opacity:.28}}
+@keyframes fx-shine{0%{transform:translateX(-260px)}40%,100%{transform:translateX(300px)}}
+@media (prefers-reduced-motion:reduce){.fx-float,.fx-shadow,.fx-shine{animation:none}}
+</style>
+<defs>
+<clipPath id="fx-clip"><rect width="256" height="256" rx="60"/></clipPath>
+<linearGradient id="fx-band" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="fx-gloss" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="fx-sh"><stop offset="0" stop-color="#1A6FFF" stop-opacity=".55"/><stop offset="1" stop-color="#1A6FFF" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse class="fx-shadow" cx="128" cy="298" rx="100" ry="11" fill="url(#fx-sh)"/>
+<g class="fx-float"><g transform="translate(0 10)">
+<rect y="14" width="256" height="256" rx="60" fill="#0b0e16"/>
+<rect y="7" width="256" height="256" rx="60" fill="#161a26"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#00599C" rx="60"/><path fill="#fff" d="M110.759 210.517C65.1254 210.517 28 173.392 28 127.759C28 82.1254 65.1254 45 110.759 45C140.204 45 167.667 60.8458 182.427 86.3533L146.611 107.079C139.224 94.3111 125.485 86.3793 110.759 86.3793C87.9416 86.3793 69.3793 104.942 69.3793 127.759C69.3793 150.575 87.9416 169.138 110.759 169.138C125.486 169.138 139.225 161.206 146.613 148.436L182.429 169.161C167.669 194.671 140.206 210.517 110.759 210.517Z"/><path fill="#fff" d="M193.517 123.161H184.321V113.965H175.127V123.161H165.931V132.356H175.127V141.552H184.321V132.356H193.517V123.161Z"/><path fill="#fff" d="M228 123.161H218.804V113.965H209.61V123.161H200.414V132.356H209.61V141.552H218.804V132.356H228V123.161Z"/></svg>
+<g clip-path="url(#fx-clip)">
+<rect width="256" height="256" fill="url(#fx-gloss)"/>
+<g transform="rotate(22 128 128)"><rect class="fx-shine" x="-40" y="-80" width="70" height="420" fill="url(#fx-band)"/></g>
+</g>
+</g></g>
+</svg>
